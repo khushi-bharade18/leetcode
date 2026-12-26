@@ -16,6 +16,7 @@
 | [1051-height-checker](https://github.com/khushi-bharade18/leetcode/tree/master/1051-height-checker) |
 | [1184-distance-between-bus-stops](https://github.com/khushi-bharade18/leetcode/tree/master/1184-distance-between-bus-stops) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushi-bharade18/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/khushi-bharade18/leetcode/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
 ## Sorting
 |  |
 | ------- |
