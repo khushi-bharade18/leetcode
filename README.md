@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/khushi-bharade18/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/khushi-bharade18/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Array
 |  |
 | ------- |
@@ -18,6 +19,7 @@
 | [1184-distance-between-bus-stops](https://github.com/khushi-bharade18/leetcode/tree/master/1184-distance-between-bus-stops) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushi-bharade18/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/khushi-bharade18/leetcode/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/khushi-bharade18/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -28,6 +30,7 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/khushi-bharade18/leetcode/tree/master/1051-height-checker) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/khushi-bharade18/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -37,6 +40,7 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/khushi-bharade18/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0575-distribute-candies](https://github.com/khushi-bharade18/leetcode/tree/master/0575-distribute-candies) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/khushi-bharade18/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
