@@ -1,13 +1,16 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        bool secLarge = false;
-        for(char ch : "9876543210"){
-            if(s.contains(ch)){
-                if(secLarge) return ch - '0';
-                secLarge = true;
+        int first = -1, second = -1;
+        for(char ch : s){
+            if(ch >= '0' && ch <= '9'){
+                int temp = ch - '0';
+                if(temp > first){
+                    second = first;
+                    first = temp;
+                }  else if(temp < first && temp > second) second = temp;
             }
         }
-        return -1;
+        return second;
     }
 };
