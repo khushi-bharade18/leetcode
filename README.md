@@ -11,6 +11,7 @@
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushi-bharade18/leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/khushi-bharade18/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0575-distribute-candies](https://github.com/khushi-bharade18/leetcode/tree/master/0575-distribute-candies) |
 | [0896-monotonic-array](https://github.com/khushi-bharade18/leetcode/tree/master/0896-monotonic-array) |
@@ -24,12 +25,14 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushi-bharade18/leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/khushi-bharade18/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0922-sort-array-by-parity-ii](https://github.com/khushi-bharade18/leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [1051-height-checker](https://github.com/khushi-bharade18/leetcode/tree/master/1051-height-checker) |
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushi-bharade18/leetcode/tree/master/0169-majority-element) |
 | [1051-height-checker](https://github.com/khushi-bharade18/leetcode/tree/master/1051-height-checker) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/khushi-bharade18/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bubble Sort
@@ -39,6 +42,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushi-bharade18/leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/khushi-bharade18/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0575-distribute-candies](https://github.com/khushi-bharade18/leetcode/tree/master/0575-distribute-candies) |
 | [1796-second-largest-digit-in-a-string](https://github.com/khushi-bharade18/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
@@ -56,4 +60,12 @@
 |  |
 | ------- |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushi-bharade18/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/khushi-bharade18/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/khushi-bharade18/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
